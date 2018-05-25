@@ -5,7 +5,7 @@ Internally app usage popular search engine to make a guess. However search engin
 
 If you are on WIFI => Restart Router(impractical) or switch to data
 
-If you are on Data=> Toggle aeroplane mode or swich to wifi
+If you are on Data=> Toggle aeroplane mode or switch to wifi
 
 If that doesn't help, there is nothing app could do. Try to not click more often.
 
