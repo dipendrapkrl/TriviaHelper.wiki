@@ -30,10 +30,9 @@ Unknown error. Please restart the app| Sometimes, bad things happen which is unf
 
 
 ## How to:
-### 1. How to select area for apps like Brainbhazzi ? 
+### 1. How to select area for apps whose question area and option area cannot be precisely selected ? 
 If the area of the question and answer cannot be distinctly separated into two areas, you can also specify them as single block. 
-To help you, Shibili has created a video to showcase it. A huge thanks to him.
-
+There are some videos in youtube you can follow
 https://www.youtube.com/watch?v=mz1pTb9a160
 
 
