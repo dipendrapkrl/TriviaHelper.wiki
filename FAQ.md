@@ -27,6 +27,7 @@ Operation timed out. Took longer than x secs | If the app takes more than x seco
 No results found | The searches were made but none of the words from any one of the options were present in the search result. Try tapping the view again to see if helps. Sometimes, weak internet might also cause this which is rare though.
 Same results for all options| Like the message says, all of the options had exact same count of the words in the search result. So, again, use your own judgement as app doesn't have any information for you to help you in this particular question. Sometimes, tapping again might give you result though.
 Uncertain between optionX and optionY | Based on the statistics app gathered from search result, 2 of the options had exact same number of repetition of the words. So, app is not able to find clear winner. So, decide among one of them if you have no personal opinion.
+Network TriviaError. Please try again | The app was not able to get search result from the search engine specified.<ul><li>Mostly related to connectivity or parsing issue. Check your internet connectivity</li><li>If you have tinkered settings from Settings screen, you might have provided wrong search engine URL. Double check it.</li></ul>
 Unknown error. Please restart the app| Sometimes, bad things happen which is unfortunate. To prevent app from crashing, this message is shown as toast. In this case, your best bet is to dismiss the floating bar of the app and start again.
 
 
