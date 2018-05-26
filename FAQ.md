@@ -9,6 +9,9 @@ If you are on Data=> Toggle aeroplane mode or switch to wifi
 
 If that doesn't help, there is nothing app could do. Try to not click more often
 
+#### 3. Is it good to use advanced search as it is saying Google will block my ip temporarily
+Since the app has Bing as fallback search engine, you will not be locked out. Also bing looks promising. My opinion is that you should. More the data, more is the accuracy. You can achieve it by setting some of the advanced options from settings screen.
+
 ## Error Messages
 Error Message | Explanation
 --------------|------------
