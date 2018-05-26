@@ -12,3 +12,29 @@ If that doesn't help, there is nothing app could do. Try to not click more often
 #### 3. Some times it says not able to find options - mainly when the options are single character 
 
 Single characters are ignored but I am thinking of adding that in future updates.
+
+
+## Error Messages
+Error Message | Explanation
+--------------|------------
+No text found in the screen.| When you clicked the floating bar, the app tried to find text in the area that you had specified when you created the profile. But no text was detected in that area.
+Unable to distinguish question and options | the app was not able to break the detected text into 4 categories (1 Question and 3 options)<ul><li> Either you are trying to use the selected profile in wrong image/app/screen [Try with the right app/image].</li><li>OR you did not select the area properly when you were creating profile.[Delete profile and select area again properly]</li></ul>
+Question could not be found.| In the question area you specified while creating profile, there was no text present. <ul><li> Either you are trying to use the selected profile in wrong image/app/screen [Try with the right app/image].</li><li>OR you did not select the area properly when you were creating profile.[Delete profile and select area again properly]</li></ul>
+Options could not be found.|In the options area you specified while creating profile, there was no text present
+Unable to distinguish options.| Text in options area was either was too short or  the text was not in 3 lines.  <ul><li> Either you are trying to use the selected profile in wrong image/app/screen [Try with the right app/image].</li><li>OR you did not select the option area properly when you were creating profile.[Delete profile and select area again properly]</li<li> OR if options  are single digit or letters, OCR most probably failed to detect. At the moment there is no solution. </ul>
+Traffic temporarily blocked By Search Engine. Please restart data| Every click makes 2 google searches, When you do too many clicks in short duration time(eg. 15 minutes), Google mostly tries to block the search from happenning. <ul><li> Try to limit the number of clicks to prevent this from hapenning faster</li><li> if you were on wifi, switch to data and vice versa </li> <li> if you are on data and cannot switch to wifi, turn on aeroplane mode and turn back to off. This way you will get your IP address renewed and app should start working.</li></ul>
+Operation timed out. Took longer than x secs | If the app takes more than x seconds to bring you the result, it will stop its operation and gives you this message so that you would not keep waiting for answer until its too late. If you want to increase timeout Go to Settings-> Timeout.
+No results found | The searches were made but none of the words from any one of the options were present in the search result. Try tapping the view again to see if helps. Sometimes, weak internet might also cause this which is rare though.
+Same results for all options| Like the message says, all of the options had exact same count of the words in the search result. So, again, use your own judgement as app doesn't have any information for you to help you in this particular question. Sometimes, tapping again might give you result though.
+Uncertain between optionX and optionY | Based on the statistics app gathered from search result, 2 of the options had exact same number of repetition of the words. So, app is not able to find clear winner. So, decide among one of them if you have no personal opinion.
+Unknown error. Please restart the app| Sometimes, bad things happen which is unfortunate. To prevent app from crashing, this message is shown as toast. In this case, your best bet is to dismiss the floating bar of the app and start again.
+
+
+## How to:
+### 1. How to select area for apps like Brainbhazzi ? 
+If the area of the question and answer cannot be distinctly separated into two areas, you can also specify them as single block. 
+To help you, Shibili has created a video to showcase it. A huge thanks to him.
+
+https://www.youtube.com/watch?v=mz1pTb9a160
+
+
