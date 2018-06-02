@@ -1,3 +1,7 @@
+### How to Tweak Settings to achieve higher result?
+Follow this screenshot. Note that these settings makes search engine temporarily block searches faster than it would normally.
+
+
 #### 1. IP Address problem is frequent and didn't understand what to do to for that.
 
 Internally app usage popular search engine to make a guess. However search engine has limitation of certain number of queries in certain interval. So, if you tap too frequently, the chances are you will encounter the issue more often. To quickly solve this issue you have to have your IP address changed. 
