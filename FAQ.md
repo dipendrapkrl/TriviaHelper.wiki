@@ -33,6 +33,6 @@ Unknown error. Please restart the app| Sometimes, bad things happen which is unf
 ### 1. How to select area for apps whose question area and option area cannot be precisely selected ? 
 If the area of the question and answer cannot be distinctly separated into two areas, you can also specify them as single block. 
 There are some videos in youtube you can follow
-https://www.youtube.com/watch?v=mz1pTb9a160
-
-
+https://youtu.be/mz1pTb9a160 
+https://youtu.be/wPHy2F5WsN8
+https://youtu.be/e2eYdxyvcqk
