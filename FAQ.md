@@ -1,7 +1,7 @@
 ### How to Tweak Settings to achieve higher result?
 Follow this screenshot. Note that these settings makes search engine temporarily block searches faster than it would normally.
 
-
+![Tweak Settings](https://user-images.githubusercontent.com/2265698/41027221-22895ff4-697f-11e8-9b72-fb6769e31bb0.jpg)
 #### 1. IP Address problem is frequent and didn't understand what to do to for that.
 
 Internally app usage popular search engine to make a guess. However search engine has limitation of certain number of queries in certain interval. So, if you tap too frequently, the chances are you will encounter the issue more often. To quickly solve this issue you have to have your IP address changed. 
@@ -36,3 +36,7 @@ Unknown error. Please restart the app| Sometimes, bad things happen which is unf
 ## How to:
 ### 1. How to select area for apps whose question area and option area cannot be precisely selected ? 
 If the area of the question and answer cannot be distinctly separated into two areas, you can also specify them as single block. 
+There are some videos created by fans. Try this link to reach them in youtube.
+
+https://www.youtube.com/results?search_query=trivia+helper+cropping
+
