@@ -1,3 +1,9 @@
+### Want to talk with the developer?
+I would be more than happy to help everyone of you. But you need to understand that I am not a very free person. So, I created a place where we all can talk and help each other out. It is better to talk in a better place than in email. It is difficult to keep track of all emails and answer one by one. There is a better way to communicate.  Please join to my channel at Discord and we can talk about everything. The best thing is you will find the community.
+
+https://discord.gg/g8GxNzr
+
+
 ### How to Tweak Settings to achieve higher result?
 Follow this screenshot. Note that these settings makes search engine temporarily block searches faster than it would normally.
 
