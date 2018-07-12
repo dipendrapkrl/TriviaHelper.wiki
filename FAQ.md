@@ -3,6 +3,9 @@ I would be more than happy to help everyone of you. But you need to understand t
 
 https://discord.gg/g8GxNzr
 
+Or Facebook? 
+https://www.facebook.com/theTriviaHelper
+
 
 ### How to Tweak Settings to achieve higher result?
 Follow this screenshot. Note that these settings makes search engine temporarily block searches faster than it would normally.
