@@ -1,4 +1,4 @@
-## Privacy Policy
+## Privacy Policy of Trivia Helper
 
 Pokharel Software Services Inc. built the Trivia Helper app as a Commercial app. This SERVICE is provided by Pokharel Software Services Inc. and is intended for use as is.
 
